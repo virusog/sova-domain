@@ -34,3 +34,10 @@ https_enforced через Pages API. Не менять адрес Mini App до 
 Проверки: 41 Django-тест и 3 теста Telegram-оболочки проходят.
 
 Документация: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+
+## Синхронизация первого экрана — 2026-12-13
+
+По снимку Татьяны выявлено: основной sova уже содержит первый экран 5ea97b3,
+но зеркало 143.su оставалось на старом приветствии. Перенесены onboarding.js,
+editorial.css, sw.js и документация/браузерный сценарий. CNAME сохранён,
+бот и настройки Pages не менялись. Проверка публикации обязательна.
